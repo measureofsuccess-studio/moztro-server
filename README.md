@@ -80,7 +80,7 @@ The resulting installer will be generated in `dist/Moztro Setup 1.0.0.exe`.
 - **Developer**: Akbar Dwi Mulya
 - **Organization**: [Measure of Success](https://github.com/measureofsuccess-studio)
 - **Instagram**: [@measureofsuccess.official](https://instagram.com/measureofsuccess.official)
-- **Email**: `measureofsuccess.official@gmail.com`
+- **Email**: `hello@measureofsuccess.my.id`
 
 ---
 
