@@ -400,14 +400,16 @@ class MoztroServer extends EventEmitter {
 
           if (content === 'MOZTRO_DISCOVER' || content.includes('MOZTRO_DISCOVER')) {
             this.emit('log', `UDP Discovery received from ${rinfo.address}:${rinfo.port}`);
+            const currentIp = this.getPrimaryIP();
+            const currentMac = this.getPrimaryMAC();
             const responseData = JSON.stringify({
               type: 'MOZTRO_SERVER_ANNOUNCE',
               hostname: hostname,
-              ip: primaryIp,
-              mac: primaryMac,
+              ip: currentIp,
+              mac: currentMac,
               wsPort: this.wsPort,
               platform: process.platform,
-              version: '1.0.1'
+              version: '1.0.3'
             });
 
             this.udpSocket.send(responseData, rinfo.port, rinfo.address, (err) => {
